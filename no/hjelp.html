@@ -56,7 +56,7 @@
       {
         "@type": "Question",
         "name": "Kan den som overvåker meg se at jeg bruker SpywareMonitor?",
-        "acceptedAnswer": { "@type": "Answer", "text": "Det kan skje hvis de har telefonen din i hendene. Med Pro kan du forkle appen som Notater, Vær, Oppskrifter eller Planlegger og låse den med en PIN-kode. Varsler sier aldri hva som ble funnet, men Android viser alltid appens navn i dem. Kvitteringen fra Google på e-post og ordreloggen i Google Play viser også appens navn." }
+        "acceptedAnswer": { "@type": "Answer", "text": "Det kan skje hvis de har telefonen din i hendene. Med Pro kan du forkle appen som Notater, Vær, Oppskrifter eller Planlegger og låse den med en PIN-kode. Varsler sier aldri hva som ble funnet, og Android bruker et nøytralt navn for appen, ikke SpywareMonitor. Kvitteringen fra Google på e-post og ordreloggen i Google Play viser også appens navn." }
       },
       {
         "@type": "Question",
@@ -118,6 +118,7 @@
         <li><a href="#funnet">Noe ble funnet. Hva nå?</a></li>
         <li><a href="#sikkerhet-fanen">Hva skjer? Velg det som passer</a></li>
         <li><a href="#historikk">Hvordan bruker jeg Historikk? (Pro)</a></li>
+        <li><a href="#dagbok">Hvordan bruker jeg Dagbok? (Pro)</a></li>
         <li><a href="#pro">Hva får jeg med Pro?</a></li>
         <li><a href="#hjelp">Hvor kan jeg få hjelp?</a></li>
         <li><a href="#faq">Vanlige spørsmål</a></li>
@@ -135,7 +136,7 @@
         <li>
           <h3>Forkle appen</h3>
           <p>Trykk på <strong>Forkle appen</strong> og velg et hverdagslig navn, for eksempel <strong>Vær</strong>. Appen lukkes og kommer tilbake som Vær, med et værikon. Se etter den i <strong>appskuffen</strong> (sveip opp på startskjermen): det gamle ikonet på startskjermen er borte.</p>
-          <p class="small">Hvorfor først? Da viser alt som kommer etterpå, også varslene, allerede det hverdagslige navnet. Ett unntak: når Android spør om appen får sende varsler, viser den appens ekte navn. Appen advarer deg før det skjer, så gjør det steget når ingen ser på.</p>
+          <p class="small">Hvorfor først? Da viser alt som kommer etterpå, også varslene, allerede det hverdagslige navnet. Android selv viser aldri navnet SpywareMonitor: i sine egne innstillinger, i spørsmålene sine og over varsler bruker Android et nøytralt navn for appen. Skjermen Forkle appen i appen forteller deg hvilket navn det er.</p>
         </li>
         <li>
           <h3>Lås den med en PIN-kode</h3>
@@ -149,6 +150,8 @@
         <li>
           <h3>Slå på Sjekk automatisk</h3>
           <p>Da sjekker appen telefonen <strong>flere ganger om dagen</strong> av seg selv. Du får bare et varsel når noe bør sjekkes, og det sier aldri hva som ble funnet. Trykk på det, eller åpne appen mens det vises, så kommer du rett til det det gjaldt: selve appen, eller Historikk hvis det gjelder flere apper. Prikken på appikonet forsvinner da.</p>
+          <p>Appen sier også fra når en <strong>telefoninnstilling endres</strong> på en måte som gjør overvåking lettere, for eksempel at USB-feilsøking slås på eller en VPN du ikke kjenner.</p>
+          <p class="small">Vil du heller ikke ha varsler i det hele tatt? Slå av <strong>Vis varsler</strong>, rett under. Appen sjekker fortsatt og tar vare på alt i Historikk; du ser selv i appen.</p>
         </li>
         <li>
           <h3>Vis varsler en time senere <span class="optional">ved behov</span></h3>
@@ -156,7 +159,7 @@
         </li>
         <li>
           <h3>Slå på Opplåsingslogg</h3>
-          <p>Trykk på <strong>Opplåsingslogg</strong> og følg stegene: Android ber deg tillate <strong>Brukstilgang</strong> for appen. Fra da av ser du når telefonen ble låst opp, så du merker om noen brukte den mens du ikke var der.</p>
+          <p>Trykk på <strong>Opplåsingslogg</strong> og følg stegene: Android ber deg tillate <strong>Brukstilgang</strong> for appen. I den listen står den ikke som SpywareMonitor, men under sitt nøytrale navn (skjermen Forkle appen forteller deg hvilket). Fra da av ser du når telefonen ble låst opp, så du merker om noen brukte den mens du ikke var der.</p>
         </li>
       </ol>
 
@@ -170,7 +173,7 @@
           <figcaption>Steg 2: velg en PIN-kode, og trykk på haken</figcaption>
         </figure>
         <figure>
-          <img src="../img/help/no/setup-switches.webp" width="540" height="1160" loading="lazy" decoding="async" alt="Steg 3 til 5 i Innstillinger, nummerert i rødt: 3 Sjekk automatisk, 4 Vis varsler en time senere, 5 Opplåsingslogg">
+          <img src="../img/help/no/setup-switches.webp" width="540" height="1160" loading="lazy" decoding="async" alt="Steg 3 til 5 i Innstillinger, nummerert i rødt: 3 Sjekk automatisk, med Vis varsler rett under, 4 Vis varsler en time senere, 5 Opplåsingslogg">
           <figcaption>Steg 3, 4 og 5 i Innstillinger</figcaption>
         </figure>
       </div>
@@ -180,7 +183,7 @@
         <ul class="check-list">
           <li><strong>Rask utgang:</strong> pilen øverst til høyre lukker appen med en gang og holder den unna nylig brukte apper. Bruk den hvis noen kommer inn. Denne nettsiden har også en rød knapp for rask utgang.</li>
           <li><strong>Telefonens egen lås:</strong> sørg for at telefonen har en skjermlås som den andre ikke kjenner. Sjekk-skjermen sier fra hvis den mangler.</li>
-          <li><strong>Androids innstillinger</strong> viser alltid det ekte navnet, SpywareMonitor, også når appen er forkledd.</li>
+          <li><strong>Androids egne innstillinger</strong> viser ikke navnet SpywareMonitor: Android bruker et nøytralt navn for appen der, og over varslene sine.</li>
           <li><strong>Kvitteringen:</strong> kvitteringen fra Google på e-post og ordreloggen i Google Play viser alltid det ekte navnet. Husk det hvis noen andre kan lese e-posten din eller komme inn på Google-kontoen din.</li>
           <li><strong>Denne nettsiden</strong> vises i nettleserloggen. Åpne den på en annen enhet hvis det er tryggere: i appen viser <strong>Innstillinger → Hjelp og forklaring</strong> en kode. Rett kameraet på en annen telefon eller et nettbrett mot den, så åpnes denne siden der.</li>
         </ul>
@@ -345,8 +348,8 @@
     <h2 id="historikk">Hvordan bruker jeg Historikk? <span class="optional">Pro</span></h2>
     <div class="help-row">
       <div>
-        <p>Fanen <strong>Historikk</strong> viser, dag for dag, når telefonen ble låst opp og hvilke apper som kom eller forsvant.</p>
-        <p>Bruk de to knappene øverst: <strong>Opplåsinger</strong> viser når telefonen ble låst opp, <strong>Apper</strong> viser hvilke apper som ble installert, fikk tilgang eller ble fjernet. Vanlige nye apper vises også, ved siden av apper som kan overvåke deg. Dager som bør sjekkes, får en oransje prikk. Trykk på en dag for å se tidspunktene.</p>
+        <p>Fanen <strong>Historikk</strong> viser, dag for dag, når telefonen ble låst opp, hvilke apper som kom eller forsvant, og hvilke telefoninnstillinger som ble endret.</p>
+        <p>Bruk de to knappene øverst: <strong>Opplåsinger</strong> viser når telefonen ble låst opp, <strong>Apper</strong> viser hvilke apper som ble installert, fikk tilgang eller ble fjernet, og hvilke telefoninnstillinger som ble endret, for eksempel at USB-feilsøking ble slått på. Trykk på en endret innstilling for å se hvorfor den betyr noe og gå til den i Androids innstillinger. Vanlige nye apper vises også, ved siden av apper som kan overvåke deg. Dager som bør sjekkes, får en oransje prikk. Trykk på en dag for å se tidspunktene.</p>
         <p>Se etter en opplåsing på et tidspunkt da du ikke hadde telefonen, rett før en app ble installert. Historikk sier det til og med, for eksempel <em>Installert fra en fil · 1 min etter en opplåsing</em>.</p>
         <p>Trykk på et varsel fra appen, så åpner den Historikk på appene, eller selve appen hvis det gjelder én app, så du ser med en gang hva som endret seg.</p>
       </div>
@@ -357,16 +360,37 @@
       </figure>
     </div>
 
+    <h2 id="dagbok">Hvordan bruker jeg Dagbok? <span class="optional">Pro</span></h2>
+    <div class="help-row">
+      <div>
+        <p>Politiet og hjelpeorganisasjoner ber deg ofte føre en logg over det som skjer. <strong>Dagbok</strong> er den loggen, inne i appen: bak forkledningen og PIN-koden, i stedet for i en notat-app den andre kanskje kan lese.</p>
+        <p>Åpne fanen <strong>Sikkerhet</strong> og trykk på <strong>Dagbok</strong> under <strong>Bevis</strong>. Trykk på <strong>Legg til notat</strong> og skriv noen ord, for eksempel <em>Han visste at jeg var hos søsteren min. Det hadde jeg ikke fortalt noen.</em> Dato og klokkeslett fylles ut; trykk på <strong>Når</strong> for å endre dem.</p>
+        <ul class="check-list">
+          <li>Lukker du notatet, beholdes det du skrev. <strong>Avbryt</strong> kaster et nytt notat.</li>
+          <li>Trykk på et notat for å endre eller slette det. <strong>Slett alle notater</strong> fjerner dem for godt.</li>
+          <li>Notatene blir på telefonen, er ikke med i skysikkerhetskopien, og forlater den bare i <strong>bevisrapporten</strong> du deler: der står de i tidsrekkefølge, ved siden av det appen registrerte, merket som skrevet av deg.</li>
+          <li>Tastaturet blir bedt om ikke å lære av det du skriver her.</li>
+        </ul>
+      </div>
+      <figure class="shot">
+        <img src="../img/help/no/diary.webp" width="540" height="1160" loading="lazy" decoding="async"
+             alt="Dagbok i fanen Sikkerhet: notater med dato og klokkeslett, Slett alle notater og knappen Legg til notat">
+        <figcaption>Dagbok: dine egne notater, med dato og klokkeslett.</figcaption>
+      </figure>
+    </div>
+
     <h2 id="pro">Hva får jeg med SpywareMonitor Pro?</h2>
     <p>Pro er <strong>én betaling, uten abonnement</strong>. Fortsatt uten internett og uten reklame. Du får:</p>
     <ul class="check-list">
-      <li><strong>Automatiske sjekker</strong>: flere ganger om dagen, så en ny app som regel blir oppdaget samme dag. Du får bare et varsel når noe bør sjekkes. Det <strong>sier aldri hva som ble funnet</strong> og bruker aldri ordet spionprogram: det viser bare appens navn og <em>Trykk for å åpne</em>. Vil du, venter det en time. Slå dem på i <a href="#oppsett">steg 3 og 4 i oppsettet</a>.</li>
+      <li><strong>Automatiske sjekker</strong>: flere ganger om dagen, så en ny app som regel blir oppdaget samme dag. Du får bare et varsel når noe bør sjekkes. Det <strong>sier aldri hva som ble funnet</strong> og bruker aldri ordet spionprogram: det viser bare appens navn og <em>Trykk for å åpne</em>. Vil du, venter det en time, eller du slår av varsler og ser selv i appen. Slå dem på i <a href="#oppsett">steg 3 og 4 i oppsettet</a>.</li>
+      <li><strong>Endrede innstillinger</strong>: en melding når en telefoninnstilling endres på en måte som gjør overvåking lettere, for eksempel at USB-feilsøking slås på, skjermlåsen fjernes, eller en VPN eller proxy du ikke kjenner. Det kommer også i Historikk.</li>
       <li><strong>Opplåsingslogg</strong>: spionprogrammer kommer vanligvis inn på en telefon mens noen har den opplåst i hendene. Loggen viser <strong>når telefonen ble låst opp</strong>, så du ser om det skjedde mens du ikke var der. Den viser bare vellykkede opplåsinger: ikke mislykkede forsøk, ikke hva som ble gjort og ikke hvem som gjorde det. Du gir selv tillatelse i Android (Brukstilgang), og kan slå det av der når som helst. Se <a href="#oppsett">steg 5</a>.</li>
       <li><strong>Historikk</strong>: når hvilken app ble installert, fikk tilgang eller ble fjernet. Se <a href="#historikk">Hvordan bruker jeg Historikk?</a></li>
-      <li><strong>Bevisrapport (PDF)</strong>: alle funn og historikken i én fil, til å vise politiet eller en hjelpelinje. Den lages på språket appen er på. Appen lager den på telefonen. Først viser den <strong>Før du deler</strong>: send rapporten til deg selv på en annen enhet, eller til noen du stoler på, og ikke bruk en e-post- eller chatte-app den andre kan se. Så åpnes Androids delingsmeny; du bestemmer hvor den sendes. Filen får et nøytralt navn, for eksempel <em>report-2026-11-13-1430.pdf</em>, uten appens navn. Du finner den i Sikkerhet-fanen under <strong>Bevis</strong>.</li>
-      <li><strong>Forkledning og PIN-lås</strong>: bare du kan åpne appen, med en egen PIN-kode. Se <a href="#oppsett">steg 1 og 2 i oppsettet</a>.</li>
+      <li><strong>Bevisrapport (PDF)</strong>: alle funn og historikken i én fil, til å vise politiet eller en hjelpelinje. Den lages på språket appen er på. Appen lager den på telefonen. Først viser den <strong>Før du deler</strong>: send rapporten til deg selv på en annen enhet, eller til noen du stoler på, og ikke bruk en e-post- eller chatte-app den andre kan se. Så åpnes Androids delingsmeny; du bestemmer hvor den sendes. Filen får et nøytralt navn, for eksempel <em>report-2026-11-13-1430.pdf</em>, uten appens navn. Du finner den i Sikkerhet-fanen under <strong>Bevis</strong>. Dine egne <a href="#dagbok">dagboknotater</a> er også med, i tidsrekkefølge sammen med resten.</li>
+      <li><strong>Dagbok</strong>: skriv ned hva som skjer, med dato og klokkeslett. Se <a href="#dagbok">Hvordan bruker jeg Dagbok?</a></li>
+      <li><strong>Forkledning og PIN-lås</strong>: bare du kan åpne appen, med en egen PIN-kode. Vil du endre eller slå av låsen, ber appen om PIN-koden først. Se <a href="#oppsett">steg 1 og 2 i oppsettet</a>.</li>
     </ul>
-    <p class="warn"><strong>Godt å vite:</strong> Android viser alltid appens navn øverst i et varsel. Derfor forkler oppsettet appen først: da viser varselet det hverdagslige navnet.</p>
+    <p class="warn"><strong>Godt å vite:</strong> øverst i et varsel viser Android et nøytralt navn for appen, aldri SpywareMonitor. Selve varselet viser appens navn: forkler du appen først, viser det det hverdagslige navnet.</p>
 
     <h2 id="hjelp">Hvor kan jeg få hjelp?</h2>
     <p>Du trenger ikke stå alene i dette. Ring fra en telefon som ikke overvåkes.</p>
@@ -380,7 +404,7 @@
 
     <section class="faq" id="faq" aria-labelledby="faq-h">
       <h2 id="faq-h">Vanlige spørsmål</h2>
-      <details><summary>Hvordan kan jeg se om noen overvåker Android-telefonen min?</summary><p>SpywareMonitor sjekker alle installerte apper for tilgang som kan brukes til å overvåke deg, for eksempel å lese skjermen eller varslene, skjule ikonet eller være installert utenfor en appbutikk. Den sammenligner også appene med en liste over kjente spionprogrammer (stalkerware) og sjekker telefoninnstillinger som gjør det lettere for noen å komme inn. Alt skjer på telefonen din; ingenting sendes noe sted.</p></details><details><summary>Hva betyr oransje og rødt i SpywareMonitor?</summary><p>Oransje betyr at en app har tilgang som kan misbrukes. Ofte er det ufarlig, for eksempel en passordbehandler eller en app til en smartklokke, så se på det først. Familie- og sporingsapper, som Life360, er alltid oransje, aldri røde. Rødt betyr at appen står på listen over kjente spionprogrammer.</p></details><details><summary>SpywareMonitor fant noe. Skal jeg fjerne appen med en gang?</summary><p>Nei. Å fjerne en app eller bytte passord kan varsle den som satte den der. Ta først vare på bevis (bevisrapporten eller skjermbilder), og få så hjelp fra noen du stoler på, politiet eller en hjelpelinje, fra en telefon som ikke overvåkes. Fjern appen når det føles trygt. Sikkerhet-fanen viser stegene i riktig rekkefølge.</p></details><details><summary>Sender SpywareMonitor dataene mine noe sted?</summary><p>Nei. Appen har ingen internettilgang, så den kan ikke sende noe. Det den sjekker og registrerer, blir på telefonen og tas ikke med i skysikkerhetskopien.</p></details><details><summary>Kan den som overvåker meg se at jeg bruker SpywareMonitor?</summary><p>Det kan skje hvis de har telefonen din i hendene. Med Pro kan du forkle appen som Notater, Vær, Oppskrifter eller Planlegger og låse den med en PIN-kode. Varsler sier aldri hva som ble funnet, men Android viser alltid appens navn i dem. Kvitteringen fra Google på e-post og ordreloggen i Google Play viser også appens navn.</p></details><details><summary>Hva er den tryggeste måten å sette opp SpywareMonitor på?</summary><p>Gjør fem ting først, i Innstillinger: 1. Forkle appen, for eksempel som Vær. 2. Lås den med en PIN-kode som er en annen enn telefonens, og bruk bare fingeravtrykk hvis ingen andres er lagret. 3. Slå på Sjekk automatisk, så sjekker den flere ganger om dagen. 4. Har andre av og til telefonen din, slå på Vis varsler en time senere. 5. Slå på Opplåsingslogg. Husk pilen for rask utgang øverst til høyre.</p></details><details><summary>Jeg føler meg overvåket, men SpywareMonitor fant ingenting. Hva nå?</summary><p>Overvåking skjer ofte via kontoer, ikke apper. Slutt å dele posisjonen din i Google Maps, sjekk enhetene som er logget inn på Google-kontoen, sjekk e-post og nummer for gjenoppretting, og se etter en skjult sporer. Gjør endringer i kontoer på en annen telefon eller datamaskin.</p></details><details><summary>Er en sjekk for spionprogrammer 100 % sikker?</summary><p>Ingen sjekk kan love 100 %. Noen apper, for eksempel i en jobbprofil, forblir skjult, og nye spionprogrammer står kanskje ikke på listen ennå. Føler du deg fortsatt utrygg, snakk med politiet eller en hjelpelinje.</p></details>
+      <details><summary>Hvordan kan jeg se om noen overvåker Android-telefonen min?</summary><p>SpywareMonitor sjekker alle installerte apper for tilgang som kan brukes til å overvåke deg, for eksempel å lese skjermen eller varslene, skjule ikonet eller være installert utenfor en appbutikk. Den sammenligner også appene med en liste over kjente spionprogrammer (stalkerware) og sjekker telefoninnstillinger som gjør det lettere for noen å komme inn. Alt skjer på telefonen din; ingenting sendes noe sted.</p></details><details><summary>Hva betyr oransje og rødt i SpywareMonitor?</summary><p>Oransje betyr at en app har tilgang som kan misbrukes. Ofte er det ufarlig, for eksempel en passordbehandler eller en app til en smartklokke, så se på det først. Familie- og sporingsapper, som Life360, er alltid oransje, aldri røde. Rødt betyr at appen står på listen over kjente spionprogrammer.</p></details><details><summary>SpywareMonitor fant noe. Skal jeg fjerne appen med en gang?</summary><p>Nei. Å fjerne en app eller bytte passord kan varsle den som satte den der. Ta først vare på bevis (bevisrapporten eller skjermbilder), og få så hjelp fra noen du stoler på, politiet eller en hjelpelinje, fra en telefon som ikke overvåkes. Fjern appen når det føles trygt. Sikkerhet-fanen viser stegene i riktig rekkefølge.</p></details><details><summary>Sender SpywareMonitor dataene mine noe sted?</summary><p>Nei. Appen har ingen internettilgang, så den kan ikke sende noe. Det den sjekker og registrerer, blir på telefonen og tas ikke med i skysikkerhetskopien.</p></details><details><summary>Kan den som overvåker meg se at jeg bruker SpywareMonitor?</summary><p>Det kan skje hvis de har telefonen din i hendene. Med Pro kan du forkle appen som Notater, Vær, Oppskrifter eller Planlegger og låse den med en PIN-kode. Varsler sier aldri hva som ble funnet, og Android bruker et nøytralt navn for appen, ikke SpywareMonitor. Kvitteringen fra Google på e-post og ordreloggen i Google Play viser også appens navn.</p></details><details><summary>Hva er den tryggeste måten å sette opp SpywareMonitor på?</summary><p>Gjør fem ting først, i Innstillinger: 1. Forkle appen, for eksempel som Vær. 2. Lås den med en PIN-kode som er en annen enn telefonens, og bruk bare fingeravtrykk hvis ingen andres er lagret. 3. Slå på Sjekk automatisk, så sjekker den flere ganger om dagen. 4. Har andre av og til telefonen din, slå på Vis varsler en time senere. 5. Slå på Opplåsingslogg. Husk pilen for rask utgang øverst til høyre.</p></details><details><summary>Jeg føler meg overvåket, men SpywareMonitor fant ingenting. Hva nå?</summary><p>Overvåking skjer ofte via kontoer, ikke apper. Slutt å dele posisjonen din i Google Maps, sjekk enhetene som er logget inn på Google-kontoen, sjekk e-post og nummer for gjenoppretting, og se etter en skjult sporer. Gjør endringer i kontoer på en annen telefon eller datamaskin.</p></details><details><summary>Er en sjekk for spionprogrammer 100 % sikker?</summary><p>Ingen sjekk kan love 100 %. Noen apper, for eksempel i en jobbprofil, forblir skjult, og nye spionprogrammer står kanskje ikke på listen ennå. Føler du deg fortsatt utrygg, snakk med politiet eller en hjelpelinje.</p></details>
     </section>
 
     <h2 id="veiledninger">Flere veiledninger (på engelsk)</h2>

@@ -54,7 +54,7 @@
       {
         "@type": "Question",
         "name": "Can the person watching me see that I use SpywareMonitor?",
-        "acceptedAnswer": { "@type": "Answer", "text": "They might, if they hold your phone. With Pro you can disguise the app as Notes, Weather, Recipes or Planner and lock it with a PIN. Notifications never say what was found, but Android always shows the app's name in them. Google's purchase receipt email and Play order history also name the app." }
+        "acceptedAnswer": { "@type": "Answer", "text": "They might, if they hold your phone. With Pro you can disguise the app as Notes, Weather, Recipes or Planner and lock it with a PIN. Notifications never say what was found, and Android uses a plain, neutral name for the app, not SpywareMonitor. Google's purchase receipt email and Play order history also name the app." }
       },
       {
         "@type": "Question",
@@ -116,6 +116,7 @@
         <li><a href="#found">Something was found. What now?</a></li>
         <li><a href="#safety-tab">What's going on? Pick your situation</a></li>
         <li><a href="#history">How do I use History? (Pro)</a></li>
+        <li><a href="#diary">How do I use the Diary? (Pro)</a></li>
         <li><a href="#pro">What does Pro add?</a></li>
         <li><a href="#help">Where can I get help?</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
@@ -133,7 +134,7 @@
         <li>
           <h3>Disguise the app</h3>
           <p>Tap <strong>Disguise the app</strong> and pick an everyday name, for example <strong>Weather</strong>. The app closes and comes back as Weather, with a weather icon. Look for it in your <strong>app drawer</strong> (swipe up on the home screen): the old icon on your home screen is gone.</p>
-          <p class="small">Why first? Then everything after it, including notifications, already shows the everyday name. One exception: when Android asks whether the app may send notifications, it shows the app's real name. The app warns you before that happens, so do that step when nobody is looking.</p>
+          <p class="small">Why first? Then everything after it, including notifications, already shows the everyday name. Android itself never shows the name SpywareMonitor: in its own Settings, in its questions and above notifications it uses a plain, neutral name for the app. The Disguise screen in the app tells you which name that is.</p>
         </li>
         <li>
           <h3>Lock it with a PIN</h3>
@@ -147,6 +148,8 @@
         <li>
           <h3>Switch on Check automatically</h3>
           <p>The app then checks your phone <strong>several times a day</strong> by itself. You only get a notification when something needs a look, and it never says what was found. Tap it, or open the app while it is showing, and you go straight to what it was about: the app itself, or History if it is about more than one app. The dot on the app's icon then goes away.</p>
+          <p>The app also tells you when a <strong>phone setting changes</strong> in a way that makes watching easier, for example USB debugging turned on or a VPN you don't know.</p>
+          <p class="small">Rather no notifications at all? Switch off <strong>Show notifications</strong>, right under it. The app keeps checking and keeps everything in History; you look in the app yourself.</p>
         </li>
         <li>
           <h3>Delay notifications by an hour <span class="optional">if needed</span></h3>
@@ -154,7 +157,7 @@
         </li>
         <li>
           <h3>Switch on the Unlock log</h3>
-          <p>Tap <strong>Unlock log</strong> and follow the steps: Android asks you to allow <strong>Usage access</strong> for the app. From then on you can see when your phone was unlocked, so you notice if someone used it while you weren't there.</p>
+          <p>Tap <strong>Unlock log</strong> and follow the steps: Android asks you to allow <strong>Usage access</strong> for the app. In that list it does not appear as SpywareMonitor, but under its plain, neutral name (the Disguise screen tells you which). From then on you can see when your phone was unlocked, so you notice if someone used it while you weren't there.</p>
         </li>
       </ol>
 
@@ -168,7 +171,7 @@
           <figcaption>Step 2: choose a PIN, then tap the tick</figcaption>
         </figure>
         <figure>
-          <img src="img/help/setup-switches.webp" width="540" height="1160" loading="lazy" decoding="async" alt="Steps 3 to 5 in Settings, numbered in red: 3 Check automatically, 4 Delay notifications by an hour, 5 Unlock log">
+          <img src="img/help/setup-switches.webp" width="540" height="1160" loading="lazy" decoding="async" alt="Steps 3 to 5 in Settings, numbered in red: 3 Check automatically, with Show notifications under it, 4 Delay notifications by an hour, 5 Unlock log">
           <figcaption>Steps 3, 4 and 5 in Settings</figcaption>
         </figure>
       </div>
@@ -178,7 +181,7 @@
         <ul class="check-list">
           <li><strong>Quick exit:</strong> the arrow at the top right closes the app at once and keeps it out of recent apps. Use it if someone walks in. This website has a red Quick exit button too.</li>
           <li><strong>Your phone's own lock:</strong> make sure your phone has a screen lock that the other person doesn't know. The Check screen tells you if it hasn't.</li>
-          <li><strong>Android's Settings</strong> always show the real name, SpywareMonitor, even when the app is disguised.</li>
+          <li><strong>Android's own Settings</strong> don't show the name SpywareMonitor: Android uses a plain, neutral name for the app there, and above its notifications.</li>
           <li><strong>The receipt:</strong> Google's purchase receipt email and your Play order history always show the real name. Keep that in mind if someone else can read your email or Google account.</li>
           <li><strong>This website</strong> shows up in your browser history. Open it on another device if that is safer: in the app, <strong>Settings → Help and explanation</strong> shows a code. Point the camera of another phone or tablet at it, and this page opens there.</li>
         </ul>
@@ -351,8 +354,8 @@
     <h2 id="history">How do I use History? <span class="optional">Pro</span></h2>
     <div class="help-row">
       <div>
-        <p>The <strong>History</strong> tab shows, day by day, when your phone was unlocked and which apps came or went.</p>
-        <p>Use the two buttons at the top: <strong>Unlocks</strong> shows when your phone was unlocked, <strong>Apps</strong> shows which apps were installed, got access or were removed. Ordinary new apps are shown too, apart from apps that could watch you. Days that need a look get an orange dot. Tap a day to see the times.</p>
+        <p>The <strong>History</strong> tab shows, day by day, when your phone was unlocked, which apps came or went, and which phone settings changed.</p>
+        <p>Use the two buttons at the top: <strong>Unlocks</strong> shows when your phone was unlocked, <strong>Apps</strong> shows which apps were installed, got access or were removed, and which phone settings changed, such as USB debugging turned on. Tap a changed setting to see why it matters and go to it in Android's settings. Ordinary new apps are shown too, apart from apps that could watch you. Days that need a look get an orange dot. Tap a day to see the times.</p>
         <p>Look for an unlock at a time you didn't have your phone, just before an app was installed. History even says so, for example <em>Unlocked at 19:18, just before … was installed</em>.</p>
         <p>Tap a notification from the app, and it opens History on the apps, or the app itself if it is about one app, so you see straight away what changed.</p>
       </div>
@@ -363,16 +366,37 @@
       </figure>
     </div>
 
+    <h2 id="diary">How do I use the Diary? <span class="optional">Pro</span></h2>
+    <div class="help-row">
+      <div>
+        <p>Police and support organisations often ask you to keep a log of what happens. The <strong>Diary</strong> is that log, inside the app: behind its disguise and PIN, instead of in a notes app the other person may read.</p>
+        <p>Open the <strong>Safety</strong> tab and tap <strong>Diary</strong> under <strong>Evidence</strong>. Tap <strong>Add note</strong> and write a few words, for example <em>He knew I was at my sister's. I hadn't told anyone.</em> The date and time are filled in; tap <strong>When</strong> to change them.</p>
+        <ul class="check-list">
+          <li>Closing the note keeps what you wrote. <strong>Cancel</strong> throws a new note away.</li>
+          <li>Tap a note to change or delete it. <strong>Delete all notes</strong> removes them for good.</li>
+          <li>The notes stay on your phone, are not in your cloud backup, and only leave it inside the <strong>evidence report</strong> you share: there they are in time order, next to what the app recorded, marked as written by you.</li>
+          <li>Your keyboard is asked not to learn from what you type here.</li>
+        </ul>
+      </div>
+      <figure class="shot">
+        <img src="img/help/diary.webp" width="540" height="1160" loading="lazy" decoding="async"
+             alt="The Diary in the Safety tab: notes with their date and time, Delete all notes, and the Add note button">
+        <figcaption>The Diary: your own notes, with date and time.</figcaption>
+      </figure>
+    </div>
+
     <h2 id="pro">What does SpywareMonitor Pro add?</h2>
     <p>Pro is <strong>one payment, no subscription</strong>. Still no internet and no ads. It adds:</p>
     <ul class="check-list">
-      <li><strong>Automatic checks</strong>: several times a day, so a new app is usually noticed the same day. You only get a notification when something needs a look. It <strong>never says what was found</strong> and never uses the word spyware: it only shows the app's name and <em>Tap to open</em>. If you like, it waits an hour. Switch them on in <a href="#setup">steps 3 and 4 of the setup</a>.</li>
+      <li><strong>Automatic checks</strong>: several times a day, so a new app is usually noticed the same day. You only get a notification when something needs a look. It <strong>never says what was found</strong> and never uses the word spyware: it only shows the app's name and <em>Tap to open</em>. If you like, it waits an hour, or you switch notifications off and look in the app yourself. Switch them on in <a href="#setup">steps 3 and 4 of the setup</a>.</li>
+      <li><strong>Changed settings</strong>: a message when a phone setting changes in a way that makes watching easier, for example USB debugging turned on, the screen lock removed, or a VPN or proxy you don't know. It goes into History too.</li>
       <li><strong>Unlock log</strong>: spyware is usually put on a phone while someone has it unlocked in their hands. The log shows <strong>when your phone was unlocked</strong>, so you can see if it happened while you weren't there. It only shows successful unlocks: not failed attempts, not what was done and not who did it. You allow it yourself in Android (Usage access), and can switch it off there at any time. See <a href="#setup">step 5</a>.</li>
       <li><strong>History</strong>: when which app was installed, got access or was removed. See <a href="#history">How do I use History?</a></li>
-      <li><strong>Evidence report (PDF)</strong>: all findings and the history in one file, to show the police or a support organisation. It is made in the language the app is in. The app makes it on your phone. First it shows <strong>Before you share</strong>: send the report to yourself on another device, or to someone you trust, and don't use an email or chat app the other person can see. Then Android's share menu opens; you decide where it goes. The file gets a plain name, such as <em>report-2026-11-13-1430.pdf</em>, without the app's name. Find it in the Safety tab under <strong>Evidence</strong>.</li>
-      <li><strong>Disguise and PIN lock</strong>: only you can open the app, with a PIN of its own. See <a href="#setup">steps 1 and 2 of the setup</a>.</li>
+      <li><strong>Evidence report (PDF)</strong>: all findings and the history in one file, to show the police or a support organisation. It is made in the language the app is in. The app makes it on your phone. First it shows <strong>Before you share</strong>: send the report to yourself on another device, or to someone you trust, and don't use an email or chat app the other person can see. Then Android's share menu opens; you decide where it goes. The file gets a plain name, such as <em>report-2026-11-13-1430.pdf</em>, without the app's name. Find it in the Safety tab under <strong>Evidence</strong>. Your own <a href="#diary">diary</a> notes are in it too, in time order with the rest.</li>
+      <li><strong>Diary</strong>: write down what happens, with date and time. See <a href="#diary">How do I use the Diary?</a></li>
+      <li><strong>Disguise and PIN lock</strong>: only you can open the app, with a PIN of its own. Changing or turning off the lock asks for the PIN first. See <a href="#setup">steps 1 and 2 of the setup</a>.</li>
     </ul>
-    <p class="warn"><strong>Good to know:</strong> Android always shows the app's name at the top of a notification. That is why the setup disguises the app first: then the notification shows the everyday name.</p>
+    <p class="warn"><strong>Good to know:</strong> at the top of a notification Android shows a plain, neutral name for the app, never SpywareMonitor. The notification itself shows the app's name: disguise the app first, and it shows the everyday name.</p>
 
     <h2 id="help">Where can I get help?</h2>
     <p>You don't have to deal with this alone. Call from a phone that isn't being watched.</p>
@@ -386,7 +410,7 @@
 
     <section class="faq" id="faq" aria-labelledby="faq-h">
       <h2 id="faq-h">Frequently asked questions</h2>
-      <details><summary>How can I tell if someone is watching my Android phone?</summary><p>SpywareMonitor checks every installed app for access that could be used to watch you, such as reading your screen or notifications, hiding its icon or being installed from outside an app store. It also compares apps with a list of known spyware (stalkerware) and checks phone settings that make it easier for someone to get in. Everything happens on your phone; nothing is sent anywhere.</p></details><details><summary>What do orange and red mean in SpywareMonitor?</summary><p>Orange means an app has access that could be misused. Often it is harmless, for example a password manager or a smartwatch app, so take a look first. Family and tracking apps, such as Life360, are always orange, never red. Red means the app is on the list of known spyware.</p></details><details><summary>SpywareMonitor found something. Should I remove the app straight away?</summary><p>No. Removing an app or changing passwords can warn the person who put it there. First keep evidence (the evidence report or screenshots), then get help from someone you trust, the police or a support organisation, from a phone that isn't being watched. Remove the app when it feels safe. The Safety tab shows these steps in a safe order.</p></details><details><summary>Does SpywareMonitor send my data anywhere?</summary><p>No. The app has no internet permission, so it cannot send anything. What it checks and records stays on your phone and is not included in cloud backup.</p></details><details><summary>Can the person watching me see that I use SpywareMonitor?</summary><p>They might, if they hold your phone. With Pro you can disguise the app as Notes, Weather, Recipes or Planner and lock it with a PIN. Notifications never say what was found, but Android always shows the app's name in them. Google's purchase receipt email and Play order history also name the app.</p></details><details><summary>What is the safest way to set up SpywareMonitor?</summary><p>Do five things first, in Settings: 1. Disguise the app, for example as Weather. 2. Lock it with a PIN that differs from your phone's PIN, and only use your fingerprint if no one else's is saved. 3. Switch on Check automatically, so it checks several times a day. 4. If someone else sometimes holds your phone, switch on Delay notifications by an hour. 5. Switch on the Unlock log. Remember the Quick exit arrow at the top right.</p></details><details><summary>I feel watched, but SpywareMonitor found nothing. What now?</summary><p>Following often happens through accounts, not apps. Stop location sharing in Google Maps, check the devices signed in to your Google account, check your recovery email and phone number, and look for a hidden tracker. Do account changes on another phone or computer.</p></details><details><summary>Is any spyware check 100% reliable?</summary><p>No check can promise 100%. Some apps, for example in a work profile, stay hidden, and new spyware may not be on the list yet. If you still feel unsafe, talk to the police or a support organisation.</p></details>
+      <details><summary>How can I tell if someone is watching my Android phone?</summary><p>SpywareMonitor checks every installed app for access that could be used to watch you, such as reading your screen or notifications, hiding its icon or being installed from outside an app store. It also compares apps with a list of known spyware (stalkerware) and checks phone settings that make it easier for someone to get in. Everything happens on your phone; nothing is sent anywhere.</p></details><details><summary>What do orange and red mean in SpywareMonitor?</summary><p>Orange means an app has access that could be misused. Often it is harmless, for example a password manager or a smartwatch app, so take a look first. Family and tracking apps, such as Life360, are always orange, never red. Red means the app is on the list of known spyware.</p></details><details><summary>SpywareMonitor found something. Should I remove the app straight away?</summary><p>No. Removing an app or changing passwords can warn the person who put it there. First keep evidence (the evidence report or screenshots), then get help from someone you trust, the police or a support organisation, from a phone that isn't being watched. Remove the app when it feels safe. The Safety tab shows these steps in a safe order.</p></details><details><summary>Does SpywareMonitor send my data anywhere?</summary><p>No. The app has no internet permission, so it cannot send anything. What it checks and records stays on your phone and is not included in cloud backup.</p></details><details><summary>Can the person watching me see that I use SpywareMonitor?</summary><p>They might, if they hold your phone. With Pro you can disguise the app as Notes, Weather, Recipes or Planner and lock it with a PIN. Notifications never say what was found, and Android uses a plain, neutral name for the app, not SpywareMonitor. Google's purchase receipt email and Play order history also name the app.</p></details><details><summary>What is the safest way to set up SpywareMonitor?</summary><p>Do five things first, in Settings: 1. Disguise the app, for example as Weather. 2. Lock it with a PIN that differs from your phone's PIN, and only use your fingerprint if no one else's is saved. 3. Switch on Check automatically, so it checks several times a day. 4. If someone else sometimes holds your phone, switch on Delay notifications by an hour. 5. Switch on the Unlock log. Remember the Quick exit arrow at the top right.</p></details><details><summary>I feel watched, but SpywareMonitor found nothing. What now?</summary><p>Following often happens through accounts, not apps. Stop location sharing in Google Maps, check the devices signed in to your Google account, check your recovery email and phone number, and look for a hidden tracker. Do account changes on another phone or computer.</p></details><details><summary>Is any spyware check 100% reliable?</summary><p>No check can promise 100%. Some apps, for example in a work profile, stay hidden, and new spyware may not be on the list yet. If you still feel unsafe, talk to the police or a support organisation.</p></details>
     </section>
 
     <h2 id="guides">More guides</h2>
