@@ -311,17 +311,17 @@ code { background: var(--accent-soft); padding: 1px 6px; border-radius: 6px; fon
   .topnav a { font-size: 13px; padding: 10px 4px; }
 }
 
-/* Phones: privacy tables as stacked blocks, each value with its column name */
+/* Phones: privacy tables (not the Free and Pro table) as stacked blocks, each value with its column name */
 @media (max-width: 600px) {
-  .card table, .card tbody, .card tr, .card td { display: block; width: auto; }
-  .card tr:first-child { display: none; }
-  .card tr { border-bottom: 1px solid var(--border); padding: 12px 0; }
-  .card td { border: 0; padding: 3px 0; overflow-wrap: normal; hyphens: manual; }
-  .card td:first-child { font-weight: 600; }
-  .card td:nth-child(2)::before { content: "Purpose: "; font-weight: 600; color: var(--primary-dark); }
-  .card td:nth-child(3)::before { content: "Retention: "; font-weight: 600; color: var(--primary-dark); }
-  :lang(nb) .card td:nth-child(2)::before { content: "Formål: "; }
-  :lang(nb) .card td:nth-child(3)::before { content: "Lagringstid: "; }
+  .card table:not(.plan-table), .card table:not(.plan-table) tbody, .card table:not(.plan-table) tr, .card table:not(.plan-table) td { display: block; width: auto; }
+  .card table:not(.plan-table) tr:first-child { display: none; }
+  .card table:not(.plan-table) tr { border-bottom: 1px solid var(--border); padding: 12px 0; }
+  .card table:not(.plan-table) td { border: 0; padding: 3px 0; overflow-wrap: normal; hyphens: manual; }
+  .card table:not(.plan-table) td:first-child { font-weight: 600; }
+  .card table:not(.plan-table) td:nth-child(2)::before { content: "Purpose: "; font-weight: 600; color: var(--primary-dark); }
+  .card table:not(.plan-table) td:nth-child(3)::before { content: "Retention: "; font-weight: 600; color: var(--primary-dark); }
+  :lang(nb) .card table:not(.plan-table) td:nth-child(2)::before { content: "Formål: "; }
+  :lang(nb) .card table:not(.plan-table) td:nth-child(3)::before { content: "Lagringstid: "; }
 }
 
 /* Right-to-left pages (Arabic): mirror indents, borders and lists */
@@ -356,3 +356,15 @@ code { background: var(--accent-soft); padding: 1px 6px; border-radius: 6px; fon
   .watch { grid-template-columns: 1fr; }
   .watch-player { max-width: 300px; margin: 0 auto; width: 100%; }
 }
+
+/* Free and Pro table on the homepages */
+.table-wrap { overflow-x: auto; }
+.plan-table { margin: 6px 0 14px; }
+.plan-table th[scope="row"] { font-weight: normal; }
+.plan-table thead th { color: var(--primary-dark); border-bottom: 2px solid var(--primary); }
+.plan-table th.c, .plan-table td.c { text-align: center; width: 22%; }
+.plan-table .yes { color: var(--primary); font-weight: 700; font-size: 1.15em; }
+.plan-table .no { color: var(--muted); }
+.plan-table tr.pay th, .plan-table tr.pay td { font-weight: 600; color: var(--primary-dark); background: var(--accent-soft); border-bottom: 0; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+@media (max-width: 600px) { .plan-table th, .plan-table td { padding: 8px 6px; font-size: 15px; } }
