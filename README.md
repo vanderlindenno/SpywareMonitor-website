@@ -5,7 +5,7 @@ Source of **[spywaremonitor.app](https://spywaremonitor.app/)**, the website of 
 ## About the app
 
 - Finds known stalkerware (132 apps, by name and signing certificate), hidden apps, apps that read your screen or notifications, device admins, and apps installed from a file or from a computer over USB instead of an app store
-- Shows family and tracking apps (27 apps, such as Life360 and Qustodio) in orange, never red, with a plain explanation
+- Shows family and tracking apps (27 apps, such as Life360 and Qustodio) in blue, with a plain explanation
 - Checks the keyboard, screen lock, USB debugging and developer options
 - Access (free): which apps may use the microphone, location, camera, contacts, messages and other access, and what is normal for them
 - Pro (one payment): automatic checks, unlock log, history, an evidence report (PDF), and disguise and PIN lock
