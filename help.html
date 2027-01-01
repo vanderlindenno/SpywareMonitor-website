@@ -240,9 +240,10 @@
           <li><span class="dot orange" aria-hidden="true"></span><strong>Orange</strong>: an app has several kinds of access that <em>could</em> be misused together. It can still be harmless, but look at this one first. Tap <strong>Look at this app</strong> to see why.</li>
           <li><span class="dot red" aria-hidden="true"></span><strong>Red</strong>: an app is on the list of <strong>known spyware</strong>.</li>
         </ul>
+        <p>Did the check find something? Then the apps are listed under the shield, by icon and name, three at most. Tap one to go straight to its page.</p>
         <p>Below the shield are three cards:</p>
         <ul class="check-list">
-          <li><strong>Apps</strong>: how many apps need your attention.</li>
+          <li><strong>Apps</strong>: how many apps were checked.</li>
           <li><strong>Phone settings</strong>: how many settings make it easy for someone to get in.</li>
           <li><strong>Unlock log</strong> (Pro): when your phone was unlocked today.</li>
         </ul>
@@ -261,8 +262,11 @@
       <div>
         <p>At the top of the <strong>Apps</strong> tab are the apps that could be used to watch you, each on its own card. Most apps on your phone are fine.</p>
         <p>Under each app you see in a few words what it can do, for example <em>Can read your screen · Hidden · Not from an app store</em>. <strong>Tap the app</strong> to see all the reasons, who made it, and when it was installed. An app that came with your phone says <em>Came with your phone, signed by …</em>. The page has one main button; other choices are under <strong>More options</strong>.</p>
+        <p>The page starts with a card that tells you <strong>which app it is</strong>: its icon and name, when it was installed, where it came from and who made it. Below it you read what the app could do, and why it is listed.</p>
         <p>Do you know the app, because you put it there yourself? Then tap <strong>I know this app</strong>. It then no longer counts, and you are told if it is ever replaced by someone else's version.</p>
-        <p>Below, under <strong>Your other apps</strong>, are three cards. Each opens a screen of its own:</p>
+        <p>More apps to look at? <strong>Next app</strong> at the bottom takes you to the next one, so you don't have to go back to the list.</p>
+        <p>Do you build apps yourself? Then you may see <em>Test part of …</em>: a helper that developers' tools put on the phone. Normal if that is you; otherwise, find out who installed it.</p>
+        <p>Below, under <strong>More</strong>, are three cards. Each opens a screen of its own:</p>
         <ul class="check-list">
           <li><strong>You know these</strong>: the apps you marked as known.</li>
           <li><strong>All other apps</strong>: checked, nothing that needs a look. Newest first, with a search box.</li>
@@ -302,9 +306,9 @@
         </ol>
       </div>
       <figure class="shot">
-        <img src="img/help/detail.webp" width="540" height="1160" loading="lazy" decoding="async"
-             alt="The page of a found app: 'This app could be watching you' boxed in red, the reasons why, and an arrow to 'Safe steps, 5 steps, in the right order'">
-        <figcaption>The page of a found app, with the reasons and the steps.</figcaption>
+        <img src="img/help/detail.webp" width="540" height="1406" loading="lazy" decoding="async"
+             alt="The page of a found app: at the top, boxed in red, which app it is, with its icon, name, install date, source and maker; then 'System Sync (demo) could be watching you', the reasons why, and 'Safe steps', boxed in red">
+        <figcaption>The page of a found app: which app it is, the reasons, and the steps.</figcaption>
       </figure>
     </div>
     <div class="help-row">
@@ -371,14 +375,14 @@
       <div>
         <p>The <strong>History</strong> tab shows, day by day, when your phone was unlocked, which apps came or went, and which phone settings changed.</p>
         <p><strong>Removed apps</strong> are there too. An app removed again within a day of coming gets an orange bin and the words <em>Removed again after 15 min</em>: someone may have put it on your phone and taken it off again. Tap it, then <strong>See the unlocks that day</strong>. With Pro, the automatic check also sends its message about it.</p>
-        <p>Use the buttons at the top: <strong>Unlocks</strong> shows when your phone was unlocked, <strong>Checks</strong> shows when your phone was checked, with a hand when you checked it yourself and a clock for the automatic check. <strong>Apps</strong> shows which apps were installed, got access or were removed, and which phone settings changed, such as USB debugging turned on. Tap a changed setting to see why it matters and go to it in Android's settings. Ordinary new apps are shown too, apart from apps that could watch you. Days that need a look get an orange dot. Tap a day to see the times.</p>
+        <p>Use the buttons at the top: <strong>Unlocks</strong> shows when your phone was unlocked, <strong>Checks</strong> shows when your phone was checked, with a hand when you checked it yourself and a clock for the automatic check. <strong>Apps</strong> shows which apps were installed, got access or were removed, and which phone settings changed, such as USB debugging turned on. Tap a changed setting to see why it matters and go to it in Android's settings. Ordinary new apps are shown too, apart from apps that could watch you. Days that need a look get an orange dot, or a blue one when all there is are apps you put on the phone from a computer. Tap a day to see the times.</p>
         <p>Look for an unlock at a time you didn't have your phone, just before an app was installed. History even says so, for example <em>Unlocked at 19:18, just before … was installed</em>.</p>
         <p>Tap a notification from the app, and it opens History on the apps, or the app itself if it is about one app, so you see straight away what changed.</p>
       </div>
       <figure class="shot">
         <img src="img/help/history.webp" width="540" height="1160" loading="lazy" decoding="async"
-             alt="The History tab with the buttons Unlocks and Apps boxed in red, and an unlock just before an app was installed boxed in red with an arrow">
-        <figcaption>Unlocks or Apps, and an unlock just before an app came.</figcaption>
+             alt="The History tab with the buttons Unlocks, Apps and Checks boxed in red, and an unlock 3 minutes before an app or setting changed, boxed in red">
+        <figcaption>Unlocks, Apps or Checks, and an unlock just before an app came.</figcaption>
       </figure>
     </div>
 
@@ -446,7 +450,7 @@
 </main>
 
 <footer class="footer">
-  <div>© 2026 Nordic Appworks • SpywareMonitor</div>
+  <div>© 2026–2027 Nordic Appworks • SpywareMonitor</div>
   <nav>
     <a href="./">Home</a>
     <a href="help.html">Help</a>

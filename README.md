@@ -34,4 +34,4 @@ A plain static website hosted on GitHub Pages, without analytics or tracking. Af
 
 The list of known stalkerware mentioned on the site comes from [Echap's stalkerware indicators](https://github.com/AssoEchap/stalkerware-indicators), CC BY 4.0.
 
-© 2026 Nordic Appworks. All rights reserved.
+© 2026–2027 Nordic Appworks. All rights reserved.
