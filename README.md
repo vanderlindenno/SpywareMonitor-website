@@ -10,7 +10,7 @@ Source of **[spywaremonitor.app](https://spywaremonitor.app/)**, the website of 
 - Access (free): which apps may use the microphone, location, camera, contacts, messages and other access, and what is normal for them
 - Pro (one payment): automatic checks, unlock log, history, an evidence report (PDF), and disguise and PIN lock
 - No internet permission, no ads, no account. All data stays on the device.
-- Available in 10 languages: English, Norwegian, Dutch, German, French, Spanish, Polish, Simplified Chinese, Hindi and Arabic
+- Available in 13 languages: English, Norwegian, Dutch, German, French, Spanish, Polish, Simplified Chinese, Hindi, Arabic, Brazilian Portuguese, Portuguese and Indonesian
 
 Made by Nordic Appworks, who also make [UpdateMonitor](https://updatemonitor.app/) and [RebootMonitor](https://rebootmonitor.com/).
 
@@ -22,7 +22,7 @@ Made by Nordic Appworks, who also make [UpdateMonitor](https://updatemonitor.app
 | [Help](https://spywaremonitor.app/help.html) | Step-by-step help for the app |
 | [Norsk](https://spywaremonitor.app/no/) | Norwegian homepage, with [help](https://spywaremonitor.app/no/hjelp.html) |
 | [Nederlands](https://spywaremonitor.app/nl/) | Dutch homepage |
-| [de](https://spywaremonitor.app/de/), [fr](https://spywaremonitor.app/fr/), [es](https://spywaremonitor.app/es/), [pl](https://spywaremonitor.app/pl/), [zh](https://spywaremonitor.app/zh/), [hi](https://spywaremonitor.app/hi/), [ar](https://spywaremonitor.app/ar/) | Homepages in German, French, Spanish, Polish, Simplified Chinese, Hindi and Arabic |
+| [de](https://spywaremonitor.app/de/), [fr](https://spywaremonitor.app/fr/), [es](https://spywaremonitor.app/es/), [pl](https://spywaremonitor.app/pl/), [zh](https://spywaremonitor.app/zh/), [hi](https://spywaremonitor.app/hi/), [ar](https://spywaremonitor.app/ar/), [pt](https://spywaremonitor.app/pt/), [pt-pt](https://spywaremonitor.app/pt-pt/), [id](https://spywaremonitor.app/id/) | Homepages in German, French, Spanish, Polish, Simplified Chinese, Hindi, Arabic, Brazilian Portuguese (`pt`), Portuguese (`pt-pt`) and Indonesian |
 | [Privacy policy](https://spywaremonitor.app/privacy.html) | What the app and the website do with data |
 | [Personvern](https://spywaremonitor.app/no/personvern.html) | Norwegian privacy policy |
 
